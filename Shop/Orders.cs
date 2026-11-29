@@ -21,7 +21,7 @@ public static class Orders
     /// <summary>Apply the discount to the subtotal, then add tax.</summary>
     public static int OrderTotal(IEnumerable<(int Price, int Quantity)> lines, int discountPercent)
     {
-        var subtotal = lines.Sum(line => LineTotal(line.Price, line.Quantity));
+        var subtotal = lines.Sum(line => line.Price * line.Quantity);
         return Pricing.AddTax(Pricing.ApplyDiscount(subtotal, discountPercent));
     }
 
