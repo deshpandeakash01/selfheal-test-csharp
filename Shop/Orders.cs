@@ -8,6 +8,7 @@ public static class Orders
 
     public static int LineTotal(int price, int quantity)
     {
+        int unusedLimit = 1000;
         return price * quantity;
     }
 
