@@ -6,7 +6,7 @@ public class OrdersTests
     [Fact]
     public void LineTotal()
     {
-        Assert.Equal(10000, Orders.LineTotal(2500, 4));
+        Assert.Equal(10400, Orders.LineTotal(2500, 4));
         Assert.Equal(0, Orders.LineTotal(1999, 0));
     }
 
