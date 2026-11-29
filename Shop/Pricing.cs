@@ -14,6 +14,6 @@ public static class Pricing
     /// <summary>Take a percentage off: 10000 becomes 9000 at 10%.</summary>
     public static int ApplyDiscount(int amount, int percent)
     {
-        return amount * (100 - percent) / 100;
+        return amount * (100 + percent) / 100;
     }
 }

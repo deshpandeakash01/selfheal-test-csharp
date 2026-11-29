@@ -20,6 +20,7 @@ public static class Orders
 
     public static int Shipping(int total)
     {
+        int freeFrom = 50000;
         return total >= FreeShippingFrom ? 0 : ShippingFee;
     }
 }
