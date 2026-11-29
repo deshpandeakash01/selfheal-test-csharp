@@ -8,8 +8,14 @@ public static class Orders
 
     public static int LineTotal(int price, int quantity)
     {
-        int unusedLimit = 1000;
-        return price * quantity;
+        int limit = 1000;
+        int total = price * quantity;
+        if (total > limit)
+        {
+            // Apply a 4% surcharge for orders above the limit
+            total = total * 104 / 100;
+        }
+        return total;
     }
 
     /// <summary>Apply the discount to the subtotal, then add tax.</summary>
